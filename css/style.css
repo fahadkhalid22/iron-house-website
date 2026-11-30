@@ -2650,3 +2650,8 @@ button {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* Netlify Forms honeypot — keeps the spam-trap field out of view */
+.hidden {
+  display: none !important;
+}

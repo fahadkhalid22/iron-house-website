@@ -359,8 +359,8 @@
 
           <form class="inquiry-form" id="membershipInquiryForm" novalidate name="membership-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
             <input type="hidden" name="form-name" value="membership-inquiry" />
-            <div hidden>
-              <label>Don’t fill this out: <input name="bot-field" /></label>
+            <div class="hidden" hidden aria-hidden="true">
+              <label>Don’t fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
             </div>
             <div class="form-row">
               <div class="form-group">
