@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore IRON HOUSE training programs: Strength Training, Weight Loss, Muscle Building, Functional Fitness, HIIT Training, Personal Training, weekly schedules, and BMI calculator." />
+  <title>Training Programs | IRON HOUSE — Fitness · Strength · Discipline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="IRON HOUSE Home">
+        <svg class="brand-icon" viewBox="0 0 64 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="13" width="4" height="16" rx="2" fill="currentColor" />
+          <rect x="8" y="8" width="5" height="26" rx="2.5" fill="currentColor" />
+          <path d="M16 5H22V18H42V5H48V37H42V24H22V37H16V5Z" fill="currentColor" />
+          <rect x="51" y="8" width="5" height="26" rx="2.5" fill="currentColor" />
+          <rect x="58" y="13" width="4" height="16" rx="2" fill="currentColor" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">IRON HOUSE</span>
+          <span class="brand-tagline">FITNESS &middot; STRENGTH &middot; DISCIPLINE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="membership.html" class="nav-link">Membership</a>
+        <a href="trainers.html" class="nav-link">Trainers</a>
+        <a href="programs.html" class="nav-link active" aria-current="page">Programs</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="membership.html" class="btn btn-primary btn-sm">Join Now &rarr;</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="membership.html" class="nav-link">Membership</a></li>
+        <li><a href="trainers.html" class="nav-link">Trainers</a></li>
+        <li><a href="programs.html" class="nav-link active" aria-current="page">Programs</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="membership.html" class="btn btn-primary btn-full">Join Now &rarr;</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Programs Hero Section -->
+    <section class="about-hero" aria-labelledby="programsHeroTitle">
+      <img src="assets/programs-hero.jpg" alt="Structured strength and conditioning session on the IRON HOUSE floor" class="about-hero-bg" fetchpriority="high" decoding="async" />
+      <div class="container">
+        <div class="about-hero-content">
+          <span class="about-eyebrow">STRUCTURED TRAINING TRACKS</span>
+          <h1 class="about-hero-title" id="programsHeroTitle">
+            Purpose-Built Programs.
+            <span class="accent">Measurable Transformation.</span>
+          </h1>
+          <p class="about-hero-lead">
+            Whether your objective is building foundational barbell strength, accelerating fat loss, adding lean muscle, or improving athletic stamina, every IRON HOUSE program is structured for progressive results.
+          </p>
+          <div class="hero-btn-row">
+            <a href="#programsCatalog" class="btn btn-primary">Explore All 6 Programs &rarr;</a>
+            <a href="#bmiSection" class="btn btn-outline-light">Check Your BMI</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Six Core Training Programs Grid -->
+    <section class="page-section" id="programsCatalog" aria-labelledby="catalogHeading">
+      <div class="container">
+        <div class="section-header-center" data-reveal>
+          <span class="section-kicker">TRAINING DISCIPLINES</span>
+          <h2 class="section-heading-lg" id="catalogHeading">Six Core IRON HOUSE Programs</h2>
+          <p class="section-desc">
+            Filter by training focus or open any program overview to inspect session structure and recommended frequency.
+          </p>
+        </div>
+
+        <div class="program-filters" role="group" aria-label="Filter training programs" data-reveal>
+          <button type="button" class="filter-pill active" data-program-filter="all">All Programs (6)</button>
+          <button type="button" class="filter-pill" data-program-filter="strength">Strength &amp; Hypertrophy</button>
+          <button type="button" class="filter-pill" data-program-filter="conditioning">Weight Loss &amp; HIIT</button>
+          <button type="button" class="filter-pill" data-program-filter="coaching">Functional &amp; 1-on-1</button>
+        </div>
+
+        <div class="programs-grid" data-reveal>
+          <!-- 1. Strength Training -->
+          <article class="program-card" data-program-category="strength" data-session-format="60 Min &middot; 3&ndash;4 Sessions / Week &middot; Calibrated Barbell Focus">
+            <div class="program-photo-wrap">
+              <img src="assets/program-strength.jpg" alt="Athlete performing heavy barbell squats in Strength Training program" loading="lazy" decoding="async" />
+              <span class="program-level-badge">All Levels</span>
+            </div>
+            <div class="program-card-body">
+              <span class="program-focus-tag">Maximal Force &amp; Technique</span>
+              <h3 class="program-title">Strength Training</h3>
+              <p class="program-desc">
+                Master the squat, bench press, deadlift, and overhead press through progressive overload blocks designed to build full-body power and joint resilience.
+              </p>
+              <div class="program-meta-row">
+                <span>Duration: <strong>60 Min</strong></span>
+                <span>Schedule: <strong>3&ndash;4x / Week</strong></span>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" data-learn-program>Learn More &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 2. Weight Loss -->
+          <article class="program-card" data-program-category="conditioning" data-session-format="50 Min &middot; 3&ndash;5 Sessions / Week &middot; Resistance + Metabolic Conditioning">
+            <div class="program-photo-wrap">
+              <img src="assets/program-weightloss.jpg" alt="High-energy resistance circuit for sustainable weight loss" loading="lazy" decoding="async" />
+              <span class="program-level-badge">Beginner Friendly</span>
+            </div>
+            <div class="program-card-body">
+              <span class="program-focus-tag">Sustainable Fat Loss</span>
+              <h3 class="program-title">Weight Loss</h3>
+              <p class="program-desc">
+                Pairs full-body metabolic resistance circuits with heart-rate-guided conditioning to maximize calorie expenditure while protecting hard-earned lean muscle.
+              </p>
+              <div class="program-meta-row">
+                <span>Duration: <strong>50 Min</strong></span>
+                <span>Schedule: <strong>3&ndash;5x / Week</strong></span>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" data-learn-program>Learn More &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 3. Muscle Building -->
+          <article class="program-card" data-program-category="strength" data-session-format="60 Min &middot; 4 Sessions / Week &middot; Upper/Lower &amp; Push/Pull Splits">
+            <div class="program-photo-wrap">
+              <img src="assets/program-muscle.jpg" alt="Controlled dumbbell hypertrophy training for muscle building" loading="lazy" decoding="async" />
+              <span class="program-level-badge">All Levels</span>
+            </div>
+            <div class="program-card-body">
+              <span class="program-focus-tag">Hypertrophy &amp; Symmetry</span>
+              <h3 class="program-title">Muscle Building</h3>
+              <p class="program-desc">
+                Structured hypertrophy training utilizing controlled volume, mechanical tension, and targeted accessory work to add dense, balanced muscle mass.
+              </p>
+              <div class="program-meta-row">
+                <span>Duration: <strong>60 Min</strong></span>
+                <span>Schedule: <strong>4x / Week</strong></span>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" data-learn-program>Learn More &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 4. Functional Fitness -->
+          <article class="program-card" data-program-category="coaching" data-session-format="50 Min &middot; 3 Sessions / Week &middot; Kettlebells, Sleds &amp; Mobility">
+            <div class="program-photo-wrap">
+              <img src="assets/program-functional.jpg" alt="Kettlebell and turf conditioning in Functional Fitness program" loading="lazy" decoding="async" />
+              <span class="program-level-badge">All Levels</span>
+            </div>
+            <div class="program-card-body">
+              <span class="program-focus-tag">Mobility &amp; Athletic Stamina</span>
+              <h3 class="program-title">Functional Fitness</h3>
+              <p class="program-desc">
+                Enhances core stability, rotational power, and everyday movement efficiency using kettlebells, prowler sleds, sandbags, and bodyweight mechanics.
+              </p>
+              <div class="program-meta-row">
+                <span>Duration: <strong>50 Min</strong></span>
+                <span>Schedule: <strong>3x / Week</strong></span>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" data-learn-program>Learn More &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 5. HIIT Training -->
+          <article class="program-card" data-program-category="conditioning" data-session-format="45 Min &middot; 2&ndash;4 Sessions / Week &middot; High-Output Interval Blocks">
+            <div class="program-photo-wrap">
+              <img src="assets/program-hiit.jpg" alt="Battle ropes and sprint intervals in HIIT Training session" loading="lazy" decoding="async" />
+              <span class="program-level-badge">Intermediate +</span>
+            </div>
+            <div class="program-card-body">
+              <span class="program-focus-tag">Explosive Conditioning</span>
+              <h3 class="program-title">HIIT Training</h3>
+              <p class="program-desc">
+                Fast-paced work-to-rest intervals across assault bikes, rowers, battle ropes, and sprint turf engineered to elevate VO2 max and metabolic output.
+              </p>
+              <div class="program-meta-row">
+                <span>Duration: <strong>45 Min</strong></span>
+                <span>Schedule: <strong>2&ndash;4x / Week</strong></span>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" data-learn-program>Learn More &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 6. Personal Training -->
+          <article class="program-card" data-program-category="coaching" data-session-format="60 Min &middot; Flexible 1-on-1 Scheduling &middot; Custom Periodization">
+            <div class="program-photo-wrap">
+              <img src="assets/program-personal.jpg" alt="1-on-1 Personal Training coaching session at IRON HOUSE" loading="lazy" decoding="async" />
+              <span class="program-level-badge">1-on-1 Tailored</span>
+            </div>
+            <div class="program-card-body">
+              <span class="program-focus-tag">Bespoke Coaching</span>
+              <h3 class="program-title">Personal Training</h3>
+              <p class="program-desc">
+                Dedicated 1-on-1 coaching built around your exact biomechanics, schedule, and performance milestones with ongoing accountability and nutrition guidance.
+              </p>
+              <div class="program-meta-row">
+                <span>Duration: <strong>60 Min</strong></span>
+                <span>Schedule: <strong>Custom 1-on-1</strong></span>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" data-learn-program>Learn More &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Training Style Finder -->
+    <section class="page-section-alt" aria-labelledby="styleFinderHeading">
+      <div class="container">
+        <div class="section-header-center" data-reveal>
+          <span class="section-kicker">FIND YOUR FIT</span>
+          <h2 class="section-heading-lg" id="styleFinderHeading">Match Your Goal to the Right Training Style</h2>
+          <p class="section-desc">
+            Select your primary objective below to view the recommended IRON HOUSE program track.
+          </p>
+        </div>
+
+        <div class="style-finder-box" data-reveal>
+          <div class="style-tabs" role="tablist" aria-label="Select primary fitness goal">
+            <button type="button" class="style-tab-btn active" role="tab" aria-selected="true" data-style-goal="strength">Build Strength &amp; Size</button>
+            <button type="button" class="style-tab-btn" role="tab" aria-selected="false" data-style-goal="fatloss">Burn Fat &amp; Condition</button>
+            <button type="button" class="style-tab-btn" role="tab" aria-selected="false" data-style-goal="mobility">Move Better &amp; Endurance</button>
+            <button type="button" class="style-tab-btn" role="tab" aria-selected="false" data-style-goal="custom">1-on-1 Custom Guidance</button>
+          </div>
+
+          <div class="style-result-panel" aria-live="polite">
+            <div>
+              <h3 id="styleResultTitle">Recommended: Strength Training &amp; Muscle Building</h3>
+              <p id="styleResultDesc">
+                Ideal if your goal is increasing maximal barbell strength, building dense lean muscle mass, and following progressive overload blocks with calibrated free weights.
+              </p>
+              <div class="style-result-tags" id="styleResultTags">
+                <span>Barbell &amp; Dumbbell Focus</span>
+                <span>3&ndash;4 Days / Week</span>
+                <span>All Levels Supported</span>
+              </div>
+            </div>
+            <div class="style-cta-stack">
+              <a href="membership.html" class="btn btn-primary btn-full">Explore Memberships &rarr;</a>
+              <a href="trainers.html" class="btn btn-outline btn-full">Meet the Coaches</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Weekly Training Schedule Overview -->
+    <section class="page-section" id="weeklySchedule" aria-labelledby="scheduleHeading">
+      <div class="container">
+        <div class="section-header-center" data-reveal>
+          <span class="section-kicker">WEEKLY TIMETABLE</span>
+          <h2 class="section-heading-lg" id="scheduleHeading">Structured Group &amp; Floor Schedule</h2>
+          <p class="section-desc">
+            Open gym floor access runs daily from 5:00 AM to 11:00 PM (6:00 AM &ndash; 9:00 PM weekends) alongside coach-led sessions below.
+          </p>
+        </div>
+
+        <div class="schedule-table-wrap" data-reveal>
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th scope="col">Time Slot</th>
+                <th scope="col">Monday &amp; Wednesday</th>
+                <th scope="col">Tuesday &amp; Thursday</th>
+                <th scope="col">Friday</th>
+                <th scope="col">Saturday</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="schedule-time">06:30 AM</td>
+                <td>
+                  <span class="slot-pill">Strength Training</span>
+                  <span class="slot-sub">Coach Marcus V. &middot; 60 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">HIIT Training</span>
+                  <span class="slot-sub">Coach Elena R. &middot; 45 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">Functional Fitness</span>
+                  <span class="slot-sub">Coach Maya L. &middot; 50 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">Open Lifting Club</span>
+                  <span class="slot-sub">All Coaches &middot; 90 Min</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="schedule-time">10:00 AM</td>
+                <td>
+                  <span class="slot-pill">Weight Loss Circuit</span>
+                  <span class="slot-sub">Coach Claire B. &middot; 50 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">Muscle Building</span>
+                  <span class="slot-sub">Coach Devon B. &middot; 60 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">Weight Loss Circuit</span>
+                  <span class="slot-sub">Coach Claire B. &middot; 50 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">HIIT Turf Challenge</span>
+                  <span class="slot-sub">Coach Elena R. &middot; 45 Min</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="schedule-time">05:30 PM</td>
+                <td>
+                  <span class="slot-pill">Muscle Building</span>
+                  <span class="slot-sub">Coach Devon B. &middot; 60 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">Strength Training</span>
+                  <span class="slot-sub">Coach Tariq A. &middot; 60 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">HIIT Training</span>
+                  <span class="slot-sub">Coach Elena R. &middot; 45 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">1-on-1 Assessments</span>
+                  <span class="slot-sub">By Appointment</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="schedule-time">07:00 PM</td>
+                <td>
+                  <span class="slot-pill">Functional Fitness</span>
+                  <span class="slot-sub">Coach Maya L. &middot; 50 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">Weight Loss Circuit</span>
+                  <span class="slot-sub">Coach Claire B. &middot; 50 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">Strength Foundations</span>
+                  <span class="slot-sub">Coach Marcus V. &middot; 60 Min</span>
+                </td>
+                <td>
+                  <span class="slot-pill">Open Gym Access</span>
+                  <span class="slot-sub">Until 9:00 PM</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive BMI Calculator -->
+    <section class="page-section-alt" id="bmiSection" aria-labelledby="bmiHeading">
+      <div class="container">
+        <div class="section-header-center" data-reveal>
+          <span class="section-kicker">FITNESS BENCHMARK TOOL</span>
+          <h2 class="section-heading-lg" id="bmiHeading">Interactive BMI Calculator</h2>
+          <p class="section-desc">
+            Enter your height and weight in metric units to calculate your Body Mass Index and see which IRON HOUSE training track aligns best.
+          </p>
+        </div>
+
+        <div class="bmi-wrapper" data-reveal>
+          <form class="bmi-form" id="bmiCalculatorForm" novalidate>
+            <div class="form-group">
+              <label for="bmiHeight">Height (cm) *</label>
+              <input type="number" id="bmiHeight" name="bmiHeight" class="form-control" placeholder="e.g. 178" min="100" max="250" step="0.1" required />
+              <span class="field-error" id="errBmiHeight">Please enter a realistic height between 100 cm and 250 cm.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="bmiWeight">Weight (kg) *</label>
+              <input type="number" id="bmiWeight" name="bmiWeight" class="form-control" placeholder="e.g. 76" min="30" max="300" step="0.1" required />
+              <span class="field-error" id="errBmiWeight">Please enter a realistic weight between 30 kg and 300 kg.</span>
+            </div>
+
+            <div class="form-feedback" id="bmiErrorBanner" role="alert"></div>
+
+            <button type="submit" class="btn btn-primary btn-full">Calculate BMI &rarr;</button>
+          </form>
+
+          <div class="bmi-result-card" id="bmiResultCard" aria-live="polite">
+            <span class="section-kicker kicker-tight">YOUR BMI RESULT</span>
+            <div class="bmi-score-row">
+              <span class="bmi-score-value" id="bmiScoreValue">--.-</span>
+              <span class="bmi-category-badge" id="bmiCategoryBadge">Awaiting Input</span>
+            </div>
+            <p class="bmi-message" id="bmiMessage">
+              Enter your height in centimeters and weight in kilograms on the left to view your BMI score, category classification, and tailored IRON HOUSE program guidance.
+            </p>
+            <div class="bmi-scale-legend">
+              <span><strong>Underweight:</strong> Below 18.5</span>
+              <span><strong>Normal Weight:</strong> 18.5 &ndash; 24.9</span>
+              <span><strong>Overweight:</strong> 25.0 &ndash; 29.9</span>
+              <span><strong>Obesity:</strong> 30.0 &amp; Above</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Program FAQ Accordion -->
+    <section class="page-section" aria-labelledby="programFaqHeading">
+      <div class="container">
+        <div class="section-header-center" data-reveal>
+          <span class="section-kicker">PROGRAM FAQS</span>
+          <h2 class="section-heading-lg" id="programFaqHeading">Training &amp; Scheduling Questions</h2>
+          <p class="section-desc">
+            Answers to common questions about program difficulty, class access, and combining training styles.
+          </p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>Are these programs suitable if I am completely new to lifting?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9" /></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              Yes. Every group session and training template includes scalable load progressions and movement regressions coached directly by our certified trainers so beginners build confidence safely.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I combine Strength Training with HIIT or Weight Loss sessions?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9" /></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              Absolutely. Many members pair 2&ndash;3 days of Strength Training or Muscle Building with 1&ndash;2 HIIT or Functional Fitness sessions for balanced strength and cardiovascular conditioning.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Which membership plans include small-group classes?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9" /></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              Unlimited small-group classes across Strength, Weight Loss, Muscle Building, Functional Fitness, and HIIT are included in both our Premium and Elite membership plans.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Call-to-Action Banner -->
+    <section class="page-section-alt" aria-labelledby="programsCtaHeading">
+      <div class="container">
+        <div class="cta-banner" data-reveal>
+          <div class="cta-banner-copy">
+            <span class="section-kicker">TAKE THE FIRST STEP</span>
+            <h2 class="section-heading-lg" id="programsCtaHeading">Start Training With a Structured Plan</h2>
+            <p class="section-desc">
+              Join IRON HOUSE today or speak with a coach to map out your first 90 days of strength and conditioning.
+            </p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="membership.html" class="btn btn-primary">Join IRON HOUSE &rarr;</a>
+            <a href="contact.html" class="btn btn-outline">Ask a Coach</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Program Overview Modal -->
+  <div class="modal-backdrop" id="programDetailModal" role="dialog" aria-modal="true" aria-labelledby="modalProgramTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>Program Overview &amp; Session Format</h3>
+        <button type="button" class="modal-close" id="closeProgramModalBtn" aria-label="Close Program Overview">&times;</button>
+      </div>
+      <div class="trainer-modal-body">
+        <div class="trainer-modal-grid">
+          <img src="assets/program-strength.jpg" alt="Program training photo" class="trainer-modal-photo" id="modalProgramPhoto" />
+          <div>
+            <h3 class="trainer-name trainer-name-lg" id="modalProgramTitle">Program Name</h3>
+            <p class="trainer-role" id="modalProgramFormat">60 Min &middot; 3&ndash;4 Sessions / Week</p>
+            <div class="trainer-modal-meta">
+              <span class="trainer-spec-tag eyebrow-compact" id="modalProgramFocus">Focus</span>
+              <span class="hero-eyebrow no-line eyebrow-compact" id="modalProgramLevel">Level</span>
+            </div>
+            <p class="trainer-bio bio-spaced" id="modalProgramDesc">Program description details.</p>
+            <div class="modal-action-row">
+              <a href="membership.html" class="btn btn-primary">Join With This Program &rarr;</a>
+              <a href="contact.html?subject=programs" class="btn btn-outline" id="modalProgramBookLink">Ask a Coach</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="IRON HOUSE">
+            <svg class="brand-icon" viewBox="0 0 64 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="2" y="13" width="4" height="16" rx="2" fill="currentColor" />
+              <rect x="8" y="8" width="5" height="26" rx="2.5" fill="currentColor" />
+              <path d="M16 5H22V18H42V5H48V37H42V24H22V37H16V5Z" fill="currentColor" />
+              <rect x="51" y="8" width="5" height="26" rx="2.5" fill="currentColor" />
+              <rect x="58" y="13" width="4" height="16" rx="2" fill="currentColor" />
+            </svg>
+            <div class="brand-text">
+              <span class="brand-name">IRON HOUSE</span>
+              <span class="brand-tagline">FITNESS &middot; STRENGTH &middot; DISCIPLINE</span>
+            </div>
+          </a>
+          <p class="footer-desc">
+            A modern strength and conditioning gym built for dedicated athletes and everyday lifters pursuing lasting physical transformation.
+          </p>
+          <p class="footer-slogan">Fitness &middot; Strength &middot; Discipline</p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="membership.html">Membership Plans</a></li>
+            <li><a href="trainers.html">Expert Trainers</a></li>
+            <li><a href="programs.html">Training Programs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Programs</h4>
+          <ul class="footer-links">
+            <li><a href="programs.html">Strength Training</a></li>
+            <li><a href="programs.html">Weight Loss</a></li>
+            <li><a href="programs.html">Muscle Building</a></li>
+            <li><a href="programs.html">Functional Fitness</a></li>
+            <li><a href="programs.html">HIIT Training</a></li>
+            <li><a href="programs.html">Personal Training</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Visit &amp; Hours</h4>
+          <ul class="footer-links">
+            <li>Mon &ndash; Fri: 5:00 AM &ndash; 11:00 PM</li>
+            <li>Sat &ndash; Sun: 6:00 AM &ndash; 9:00 PM</li>
+            <li>100 Ironworks Ave (Placeholder)</li>
+            <li><a href="contact.html">Book a Facility Tour &rarr;</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 IRON HOUSE. All rights reserved.</span>
+        <span>Fitness &middot; Strength &middot; Discipline</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
