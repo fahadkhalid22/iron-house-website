@@ -177,6 +177,57 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // ------------------------------------------------------------------------
+  // Shared Netlify Forms submission helper (membership + contact forms)
+  // Posts URL-encoded form data to "/" so Netlify Forms stores the entry.
+  // Success is only shown once Netlify responds with an OK status.
+  // ------------------------------------------------------------------------
+  const submitToNetlify = (form, feedbackEl, messages) => {
+    if (form.dataset.submitting === 'true') return;
+
+    const submitBtn = form.querySelector('[type="submit"]');
+    const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
+
+    form.dataset.submitting = 'true';
+    form.setAttribute('aria-busy', 'true');
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+    }
+
+    const formData = new FormData(form);
+    if (!formData.has('form-name')) {
+      formData.append('form-name', form.getAttribute('name'));
+    }
+
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(formData).toString()
+    })
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error(`Form submission failed with status ${response.status}`);
+        }
+        form.reset();
+        if (typeof messages.onReset === 'function') messages.onReset();
+        feedbackEl.className = 'form-feedback success';
+        feedbackEl.textContent = messages.success;
+      })
+      .catch(() => {
+        feedbackEl.className = 'form-feedback error';
+        feedbackEl.textContent = messages.error;
+      })
+      .finally(() => {
+        delete form.dataset.submitting;
+        form.removeAttribute('aria-busy');
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalBtnHtml;
+        }
+      });
+  };
+
   const inquiryForm = document.getElementById('membershipInquiryForm');
   const formFeedback = document.getElementById('formFeedback');
 
@@ -230,6 +281,15 @@ document.addEventListener('DOMContentLoaded', () => {
         formFeedback.textContent = 'Please correct the highlighted fields above before submitting your membership inquiry.';
         return;
       }
+
+      event.preventDefault();
+      submitToNetlify(inquiryForm, formFeedback, {
+        success: 'Thank you! Your membership inquiry has been received. Our team will contact you shortly.',
+        error: 'Sorry, we could not send your inquiry right now. Please try again in a moment or contact us directly.',
+        onReset: () => {
+          if (planDropdown) updateSelectedPlanSummary(planDropdown.value);
+        }
+      });
     });
   }
 
@@ -701,6 +761,12 @@ document.addEventListener('DOMContentLoaded', () => {
         contactFeedback.textContent = 'Please complete all required fields correctly before submitting your message.';
         return;
       }
+
+      event.preventDefault();
+      submitToNetlify(contactForm, contactFeedback, {
+        success: 'Thank you! Your message has been sent. Our team will get back to you shortly.',
+        error: 'Sorry, we could not send your message right now. Please try again in a moment or reach us on WhatsApp.'
+      });
     });
   }
 });
